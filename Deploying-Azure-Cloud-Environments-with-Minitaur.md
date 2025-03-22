@@ -1,6 +1,8 @@
 Welcome to the minitaur-deployer wiki!
 
-* This wiki contains the deployment and operational guide for minitaur.
+* This wiki contains the deployment and operational guide for minitaur which will allow you to deploy the following architecture in the Azure Cloud:
+
+![image](https://github.com/user-attachments/assets/bc058f52-3b56-496e-b731-d98c3452e27c)
 
 ## Pre-requisites
 
